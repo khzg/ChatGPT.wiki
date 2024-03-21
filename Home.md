@@ -16,8 +16,8 @@ This wiki has been translated by ai, choose your language from the links below:
 * [Japanese](https://github.com/khzg/ChatGPT/wiki/Ai-Chat-%E3%81%A9%E3%81%93%E3%81%A7%E3%82%82-(Firefox-%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3)-%E2%80%90-Japanese)
 * [Turkish](https://github.com/khzg/ChatGPT/wiki/Ai-Chat-her-yerde-(firefox-eklentileri)-%E2%80%90-Turkish)
 * [Vietnamese](https://github.com/khzg/ChatGPT/wiki/Ai-Chat-%E1%BB%9F-m%E1%BB%8Di-n%C6%A1i-(ph%E1%BA%A7n-m%E1%BB%9F-r%E1%BB%99ng-Firefox)-%E2%80%90-Vietnamese)
-* Italian
-* Persian
-* Indonesian
-* Korean
-* Thai
+* [Italian](https://github.com/khzg/ChatGPT/wiki/Ai-Chat-ovunque-(componente-aggiuntivo-per-Firefox)-%E2%80%90-Italian)
+* [Persian](https://github.com/khzg/ChatGPT/wiki/Ai-Chat-%D8%AF%D8%B1-%D9%87%D9%85%D9%87-%D8%AC%D8%A7-(%D8%A7%D9%81%D8%B2%D9%88%D9%86%D9%87%E2%80%8C%DB%8C-%D9%81%D8%A7%DB%8C%D8%B1%D9%81%D8%A7%DA%A9%D8%B3)-%E2%80%90-Persian)
+* [Indonesian](https://github.com/khzg/ChatGPT/wiki/Ai-Chat-di-Mana-Saja-(Add%E2%80%90on-Firefox)-%E2%80%90-Indonesian)
+* [Korean](https://github.com/khzg/ChatGPT/wiki/Ai-Chat-%EB%AA%A8%EB%93%A0-%EA%B3%B3%EC%97%90%EC%84%9C-(%ED%8C%8C%EC%9D%B4%EC%96%B4%ED%8F%AD%EC%8A%A4-%EC%95%A0%EB%93%9C%EC%98%A8)-%E2%80%90-Korean)
+* [Thai](https://github.com/khzg/ChatGPT/wiki/Ai-Chat-%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88-(%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A-Firefox)-%E2%80%90-Thai)
